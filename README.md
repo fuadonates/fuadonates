@@ -158,7 +158,7 @@ Database design, optimization, security, and management across various database 
 - Specialized in building **scalable data pipelines** and **ETL/ELT solutions**
 - Expert in **data warehouse design** and **cloud data platforms**
 - Strong background in **data governance**, **quality assurance**, and **compliance**
-- Proficient in **data visualization** and **business intelligence** tools
+- Proficient in **data visualization** and **business analytics** tools
 - Experience with **big data technologies** and **distributed systems**
 
 ---
