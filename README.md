@@ -72,20 +72,6 @@
 
 ### 🏢 Professional Experience Showcase
 
-#### 🌩️ [GCP Data Lake Platform](https://github.com/fuadonates/gcp-data-lake-platform)
-Enterprise-scale data lake on Google Cloud Platform consolidating 4 heterogeneous source systems with automated ETL pipelines and real-time ingestion.
-
-**Highlights**:
-- 7 production Airflow DAGs orchestrating multi-source integration
-- Bronze-Silver medallion architecture with Apache Iceberg
-- Near real-time CDC with 30-minute refresh cycles
-- 1.45 TB data volume with projected 3.98 TB growth
-- API integration (Salesforce REST), batch processing, and streaming
-
-**Tech Stack**: GCP, BigQuery, Cloud Composer (Airflow), Dataflow, Apache Beam, Python, SQL
-**Architecture**: Bronze-Silver layers, ACID compliance
-**License**: MIT
-
 #### ❄️ [Enterprise Data Warehouse](https://github.com/fuadonates/enterprise-data-warehouse)
 Snowflake-based security analytics data warehouse processing 10M+ records daily with 98% automation rate and $146K annual savings.
 
@@ -97,7 +83,49 @@ Snowflake-based security analytics data warehouse processing 10M+ records daily 
 - Power BI and Streamlit dashboards
 
 **Tech Stack**: Snowflake, Python 3.13, dbt, SQL, Power BI, Streamlit
-**Architecture**: 3-layer medallion (Bronze-Silver-Gold)
+**Industry**: IT Security & Cybersecurity
+**License**: MIT
+
+#### 🌩️ [GCP Data Lake Platform](https://github.com/fuadonates/gcp-data-lake-platform)
+Enterprise-scale data lake on Google Cloud Platform consolidating 4 heterogeneous source systems with automated ETL pipelines and real-time ingestion.
+
+**Highlights**:
+- 7 production Airflow DAGs orchestrating multi-source integration
+- Bronze-Silver medallion architecture with Apache Iceberg
+- Near real-time CDC with 30-minute refresh cycles
+- 1.45 TB data volume with projected 3.98 TB growth
+- API integration (Salesforce REST), batch processing, and streaming
+
+**Tech Stack**: GCP, BigQuery, Cloud Composer (Airflow), Dataflow, Apache Beam, Python, SQL
+**Industry**: Logistics & Supply Chain
+**License**: MIT
+
+#### 📊 [Enterprise Storage Migration Analytics](https://github.com/fuadonates/enterprise-storage-migration-analytics)
+Data analytics and BI platform tracking global cloud storage migration for 130+ million users with real-time executive dashboards.
+
+**Highlights**:
+- 130M+ users tracked across multiple regions
+- Tableau & Power BI executive dashboards
+- MySQL, Hive, Databricks integration
+- Comprehensive data quality framework
+- Sub-second query performance on 130M+ records
+
+**Tech Stack**: Tableau, Power BI, MySQL, Apache Hive, Databricks, Spark SQL, Python
+**Industry**: Technology & Cloud Services
+**License**: MIT
+
+#### 🔄 [SQL Migration & Modernization](https://github.com/fuadonates/sql-migration-modernization)
+SQL Server to Databricks migration expertise across multiple financial services engagements with complex stored procedure translation.
+
+**Highlights**:
+- Multiple 4-month consulting engagements
+- T-SQL to Spark SQL/PySpark translation
+- 10-100x performance improvements
+- SCD Type 2 with Delta Lake
+- Cursor elimination and vectorization
+
+**Tech Stack**: Databricks, SQL Server, PySpark, Delta Lake, Spark SQL
+**Industry**: Financial Services (Banking, Insurance)
 **License**: MIT
 
 ### 🎓 Technical Skills Repositories
