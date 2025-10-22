@@ -194,26 +194,26 @@ Database design, optimization, security, and management across various database 
 
 ### 🎯 Personal Interests & Learning
 
-#### 🎮 [Game Development](https://github.com/fuadonates/game-development)
-Exploring game development concepts, mechanics, and engines. Learning journey in creating interactive experiences and game logic.
-
-**Learning Focus**: Unity, C#, Game Design Patterns, Physics, AI
-**Status**: Learning & Experimenting
-**License**: MIT
-
-#### 🤖 [IoT & Industry 5.0](https://github.com/fuadonates/iot-industry-automation)
-Exploring Internet of Things and Industry 5.0 concepts including automation, sensors, and smart manufacturing.
-
-**Learning Focus**: IoT Platforms, 5G, Edge Computing, Industrial Automation, Smart Sensors
-**Status**: Learning & Experimenting
-**License**: MIT
-
 #### 🌱 [Metabolic Rift Calculator](https://github.com/fuadonates/metabolic-rift-calculator)
 Ecological economics tool exploring the concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion in agricultural systems.
 
 **Focus**: Nutrient Flow Analysis (NPK), Soil Health, Ecological Footprint, Environmental Justice
 **Tech Stack**: Python, Pandas, Data Visualization
 **Status**: Personal Project
+**License**: MIT
+
+#### 🏭 [IoT & Industry 5.0](https://github.com/fuadonates/iot-industry-automation)
+Exploring Internet of Things and Industry 5.0 concepts including automation, sensors, and smart manufacturing.
+
+**Learning Focus**: IoT Platforms, 5G, Edge Computing, Industrial Automation, Smart Sensors
+**Status**: Learning & Experimenting
+**License**: MIT
+
+#### 🎮 [Game Development](https://github.com/fuadonates/game-development)
+Exploring game development concepts, mechanics, and engines. Learning journey in creating interactive experiences and game logic.
+
+**Learning Focus**: Unity, C#, Game Design Patterns, Physics, AI
+**Status**: Learning & Experimenting
 **License**: MIT
 
 #### ☕ [Coffee Extraction Analytics](https://github.com/fuadonates/coffee-extraction-analytics)
