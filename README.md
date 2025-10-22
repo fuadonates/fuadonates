@@ -73,7 +73,7 @@
 ### 🏢 Professional Experience Showcase
 
 #### ❄️ [Enterprise Data Warehouse](https://github.com/fuadonates/enterprise-data-warehouse)
-Snowflake-based security analytics data warehouse processing 10M+ records daily with 98% automation rate and $146K annual savings.
+Snowflake-based security analytics data warehouse for IT department of a construction and infrastructure solutions company, processing 10M+ records daily with 98% automation rate and $146K annual savings.
 
 **Highlights**:
 - 3-layer architecture (Bronze/Silver/Gold) with dimensional modeling
@@ -83,7 +83,7 @@ Snowflake-based security analytics data warehouse processing 10M+ records daily 
 - Power BI and Streamlit dashboards
 
 **Tech Stack**: Snowflake, Python 3.13, dbt, SQL, Power BI, Streamlit
-**Industry**: IT Security & Cybersecurity
+**Industry**: Construction & Infrastructure (IT Security Analytics)
 **License**: MIT
 
 #### 🌩️ [GCP Data Lake Platform](https://github.com/fuadonates/gcp-data-lake-platform)
