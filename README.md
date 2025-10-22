@@ -232,7 +232,7 @@ Applying data analytics to espresso extraction optimization. Understanding TDS, 
 - Specialized in building **scalable data pipelines** and **ETL/ELT solutions**
 - Expert in **data warehouse design** and **cloud data platforms**
 - Strong background in **data governance**, **quality assurance**, and **compliance**
-- Proficient in **data visualization** and **business intelligence** tools
+- Proficient in **data visualization** and **business analytics** tools
 - Experience with **big data technologies** and **distributed systems**
 
 ---
@@ -242,7 +242,7 @@ Applying data analytics to espresso extraction optimization. Understanding TDS, 
 ```python
 skills = {
     "Data Engineering": ["ETL/ELT", "Data Pipelines", "Data Warehousing", "Data Modeling"],
-    "Analytics": ["Statistical Analysis", "Data Visualization", "Business Intelligence", "Reporting"],
+    "Analytics": ["Statistical Analysis", "Data Visualization", "Business Analytics", "Reporting"],
     "Cloud": ["AWS", "Azure", "GCP", "Cloud Architecture", "Serverless"],
     "Programming": ["Python", "SQL", "PySpark", "Bash", "PowerShell"],
     "Tools": ["Airflow", "dbt", "Spark", "Kafka", "Docker", "Kubernetes"],
