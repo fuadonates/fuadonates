@@ -70,19 +70,51 @@
 
 ## 🎯 Featured Projects
 
-### 📦 [Data Engineering](https://github.com/fuadonates/data-engineering)
-A comprehensive collection of data engineering projects, POCs, and POKs using Python, Spark, SQL, and cloud platforms. Demonstrates end-to-end pipeline development and best practices.
+### 🏢 Professional Experience Showcase
+
+#### 🌩️ [GCP Data Lake Platform](https://github.com/fuadonates/gcp-data-lake-platform)
+Enterprise-scale data lake on Google Cloud Platform consolidating 4 heterogeneous source systems with automated ETL pipelines and real-time ingestion.
+
+**Highlights**:
+- 7 production Airflow DAGs orchestrating multi-source integration
+- Bronze-Silver medallion architecture with Apache Iceberg
+- Near real-time CDC with 30-minute refresh cycles
+- 1.45 TB data volume with projected 3.98 TB growth
+- API integration (Salesforce REST), batch processing, and streaming
+
+**Tech Stack**: GCP, BigQuery, Cloud Composer (Airflow), Dataflow, Apache Beam, Python, SQL
+**Architecture**: Bronze-Silver layers, ACID compliance
+**License**: MIT
+
+#### ❄️ [Enterprise Data Warehouse](https://github.com/fuadonates/enterprise-data-warehouse)
+Snowflake-based security analytics data warehouse processing 10M+ records daily with 98% automation rate and $146K annual savings.
+
+**Highlights**:
+- 3-layer architecture (Bronze/Silver/Gold) with dimensional modeling
+- 550+ database objects (141 raw tables, 32 dimensions, 23 facts, 148 views)
+- Real-time Snowpipe ingestion + batch processing
+- SCD Type 2 for historical tracking
+- Power BI and Streamlit dashboards
+
+**Tech Stack**: Snowflake, Python 3.13, dbt, SQL, Power BI, Streamlit
+**Architecture**: 3-layer medallion (Bronze-Silver-Gold)
+**License**: MIT
+
+### 🎓 Technical Skills Repositories
+
+#### 📦 [Data Engineering](https://github.com/fuadonates/data-engineering)
+Comprehensive collection of data engineering projects, POCs, and POKs using Python, Spark, SQL, and cloud platforms. Demonstrates end-to-end pipeline development and best practices.
 
 **Tech Stack**: Python, Apache Spark, SQL, Cloud Platforms
 **Updated**: October 2025
 
-### 🏗️ [Data Architecture](https://github.com/fuadonates/data-architecture)
-Showcases expertise in designing and optimizing data architectures for diverse business needs. Includes scalable solutions and architectural patterns.
+#### 🏗️ [Data Architecture](https://github.com/fuadonates/data-architecture)
+Expertise in designing and optimizing data architectures for diverse business needs. Scalable solutions and architectural patterns.
 
 **Tech Stack**: System Design, Data Modeling, Architecture Patterns
 **License**: MIT
 
-### ☁️ [Cloud Data Architecture](https://github.com/fuadonates/cloud-data-architecture)
+#### ☁️ [Cloud Data Architecture](https://github.com/fuadonates/cloud-data-architecture)
 Cloud-based data solutions and architectures demonstrating modern cloud-native approaches to data platform design.
 
 **Tech Stack**: AWS, Azure, GCP, Infrastructure as Code
@@ -140,7 +172,7 @@ skills = {
     "Cloud": ["AWS", "Azure", "GCP", "Cloud Architecture", "Serverless"],
     "Programming": ["Python", "SQL", "PySpark", "Bash", "PowerShell"],
     "Tools": ["Airflow", "dbt", "Spark", "Kafka", "Docker", "Kubernetes"],
-    "Databases": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Snowflake"],
+    "Databases": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Snowflake", "BigQuery", "Hive", "Databricks"],
     "Governance": ["Data Quality", "Data Lineage", "Metadata Management", "Compliance"]
 }
 ```
@@ -151,7 +183,7 @@ skills = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fuad-os/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fuadonates)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fos115@icloud.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
 ---
 
