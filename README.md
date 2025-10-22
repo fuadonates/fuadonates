@@ -208,6 +208,22 @@ Exploring Internet of Things and Industry 5.0 concepts including automation, sen
 **Status**: Learning & Experimenting
 **License**: MIT
 
+#### 🌱 [Metabolic Rift Calculator](https://github.com/fuadonates/metabolic-rift-calculator)
+Ecological economics tool exploring Karl Marx's concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion.
+
+**Focus**: Nutrient Flow Analysis (NPK), Soil Health, Ecological Footprint, Environmental Justice
+**Tech Stack**: Python, Pandas, Data Visualization
+**Status**: Personal Project
+**License**: MIT
+
+#### ☕ [Coffee Extraction Analytics](https://github.com/fuadonates/coffee-extraction-analytics)
+Applying data analytics to espresso extraction optimization. Understanding TDS, extraction yield, pressure profiling, and brew parameters for perfect shots.
+
+**Focus**: Extraction Metrics, Pressure Profiling, Water Chemistry, Systematic Dialing-In
+**Tech Stack**: Python, Pandas, Data Analysis, Statistical Modeling
+**Status**: Personal Project
+**License**: MIT
+
 ---
 
 ## 💼 Professional Experience
