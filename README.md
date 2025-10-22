@@ -269,7 +269,7 @@ skills = {
 
 <div align="center">
 
-### 🌍 "My vision: Data engineering for the planet — applying technical skills to ecological and humanitarian challenges."
+### 🌍 "Data engineering for the planet: Technical skills need to be applied to ecological and humanitarian challenges."
 
 **Thanks for visiting my profile!** ⭐️ Feel free to explore my repositories and don't hesitate to reach out for collaborations or discussions about data engineering, analytics, and exploring how technology can serve people and planet.
 
