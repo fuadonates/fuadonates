@@ -209,7 +209,7 @@ Exploring Internet of Things and Industry 5.0 concepts including automation, sen
 **Status**: Learning & Experimenting
 **License**: MIT
 
-#### 🎮 [Game Development](https://github.com/fuadonates/game-development)
+#### 🕹️ [Game Development](https://github.com/fuadonates/game-development)
 Exploring game development concepts, mechanics, and engines. Learning journey in creating interactive experiences and game logic.
 
 **Learning Focus**: Unity, C#, Game Design Patterns, Physics, AI
