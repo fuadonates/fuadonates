@@ -209,7 +209,7 @@ Exploring Internet of Things and Industry 5.0 concepts including automation, sen
 **License**: MIT
 
 #### 🌱 [Metabolic Rift Calculator](https://github.com/fuadonates/metabolic-rift-calculator)
-Ecological economics tool exploring Karl Marx's concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion.
+Ecological economics tool exploring the concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion in agricultural systems.
 
 **Focus**: Nutrient Flow Analysis (NPK), Soil Health, Ecological Footprint, Environmental Justice
 **Tech Stack**: Python, Pandas, Data Visualization
@@ -269,9 +269,9 @@ skills = {
 
 <div align="center">
 
-### 🌍 "Data engineering for the planet: Technical skills applied to ecological and humanitarian challenges."
+### 🌍 "My vision: Data engineering for the planet — applying technical skills to ecological and humanitarian challenges."
 
-**Thanks for visiting my profile!** ⭐️ Feel free to explore my repositories and don't hesitate to reach out for collaborations or discussions about data engineering, analytics, and how technology can serve ecological and social good.
+**Thanks for visiting my profile!** ⭐️ Feel free to explore my repositories and don't hesitate to reach out for collaborations or discussions about data engineering, analytics, and exploring how technology can serve people and planet.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=fuadonates&color=blueviolet&style=for-the-badge)
 
