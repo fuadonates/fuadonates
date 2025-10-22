@@ -128,6 +128,20 @@ SQL Server to Databricks migration expertise across multiple financial services 
 **Industry**: Financial Services (Banking, Insurance)
 **License**: MIT
 
+#### 💰 [Revenue Management & Pricing Analytics](https://github.com/fuadonates/revenue-management-pricing-analytics)
+Internship experience in revenue management and pricing analytics with focus on price elasticity modeling and A/B testing.
+
+**Highlights**:
+- Price elasticity analysis and demand forecasting
+- Promotional campaign ROI measurement
+- A/B testing and pricing experiments
+- Revenue forecasting with 95%+ accuracy
+- Statistical analysis and market research
+
+**Tech Stack**: Excel, SQL, Tableau, Python, Statistical Analysis
+**Industry**: Media & Entertainment
+**License**: MIT
+
 ### 🎓 Technical Skills Repositories
 
 #### 📦 [Data Engineering](https://github.com/fuadonates/data-engineering)
@@ -178,6 +192,22 @@ Database design, optimization, security, and management across various database 
 **Tech Stack**: PostgreSQL, MySQL, Database Management
 **License**: MIT
 
+### 🎯 Personal Interests & Learning
+
+#### 🎮 [Game Development](https://github.com/fuadonates/game-development)
+Exploring game development concepts, mechanics, and engines. Learning journey in creating interactive experiences and game logic.
+
+**Learning Focus**: Unity, C#, Game Design Patterns, Physics, AI
+**Status**: Learning & Experimenting
+**License**: MIT
+
+#### 🤖 [IoT & Industry 5.0](https://github.com/fuadonates/iot-industry-automation)
+Exploring Internet of Things and Industry 5.0 concepts including automation, sensors, and smart manufacturing.
+
+**Learning Focus**: IoT Platforms, 5G, Edge Computing, Industrial Automation, Smart Sensors
+**Status**: Learning & Experimenting
+**License**: MIT
+
 ---
 
 ## 💼 Professional Experience
@@ -186,7 +216,7 @@ Database design, optimization, security, and management across various database 
 - Specialized in building **scalable data pipelines** and **ETL/ELT solutions**
 - Expert in **data warehouse design** and **cloud data platforms**
 - Strong background in **data governance**, **quality assurance**, and **compliance**
-- Proficient in **data visualization** and **business analytics** tools
+- Proficient in **data visualization** and **business intelligence** tools
 - Experience with **big data technologies** and **distributed systems**
 
 ---
