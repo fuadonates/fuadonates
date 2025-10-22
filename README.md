@@ -261,12 +261,6 @@ skills = {
 
 ---
 
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=fuadonates&theme=tokyo-night&hide_border=true&area=true)
-
----
-
 <div align="center">
 
 ### 🌍 "Data engineering for the planet: Technical skills need to be applied to ecological and humanitarian challenges."
