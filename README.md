@@ -209,7 +209,7 @@ Exploring Internet of Things and Industry 5.0 concepts including automation, sen
 **License**: MIT
 
 #### 🌱 [Metabolic Rift Calculator](https://github.com/fuadonates/metabolic-rift-calculator)
-Ecological economics tool exploring Karl Marx's concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion.
+Ecological economics tool exploring the concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion.
 
 **Focus**: Nutrient Flow Analysis (NPK), Soil Health, Ecological Footprint, Environmental Justice
 **Tech Stack**: Python, Pandas, Data Visualization
