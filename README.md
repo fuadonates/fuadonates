@@ -72,7 +72,7 @@
 
 ### 🏢 Professional Experience Showcase
 
-#### ❄️ [Enterprise Data Warehouse](https://github.com/fuadonates/enterprise-data-warehouse)
+#### ❄️ [Enterprise Data Warehouse](https://gitlab.com/fuadonates/enterprise-data-warehouse)
 Snowflake-based security analytics data warehouse for IT department of a construction and infrastructure solutions company, processing 10M+ records daily with 98% automation rate and significant operational cost savings.
 
 **Highlights**:
@@ -86,7 +86,7 @@ Snowflake-based security analytics data warehouse for IT department of a constru
 **Industry**: Construction & Infrastructure (IT Security Analytics)
 **License**: MIT
 
-#### 🌩️ [GCP Data Lake Platform](https://github.com/fuadonates/gcp-data-lake-platform)
+#### 🌩️ [GCP Data Lake Platform](https://gitlab.com/fuadonates/gcp-data-lake-platform)
 Enterprise-scale data lake on Google Cloud Platform consolidating 4 heterogeneous source systems with automated ETL pipelines and real-time ingestion.
 
 **Highlights**:
@@ -100,7 +100,7 @@ Enterprise-scale data lake on Google Cloud Platform consolidating 4 heterogeneou
 **Industry**: Logistics & Supply Chain
 **License**: MIT
 
-#### 📊 [Enterprise Storage Migration Analytics](https://github.com/fuadonates/enterprise-storage-migration-analytics)
+#### 📊 [Enterprise Storage Migration Analytics](https://gitlab.com/fuadonates/enterprise-storage-migration-analytics)
 Data analytics and BI platform tracking global cloud storage migration for 130+ million users with real-time executive dashboards.
 
 **Highlights**:
@@ -114,7 +114,7 @@ Data analytics and BI platform tracking global cloud storage migration for 130+ 
 **Industry**: Technology & Cloud Services
 **License**: MIT
 
-#### 🔄 [SQL Migration & Modernization](https://github.com/fuadonates/sql-migration-modernization)
+#### 🔄 [SQL Migration & Modernization](https://gitlab.com/fuadonates/sql-migration-modernization)
 SQL Server to Databricks migration expertise across multiple financial services engagements with complex stored procedure translation.
 
 **Highlights**:
@@ -128,7 +128,7 @@ SQL Server to Databricks migration expertise across multiple financial services 
 **Industry**: Financial Services (Banking, Insurance)
 **License**: MIT
 
-#### 💰 [Revenue Management & Pricing Analytics](https://github.com/fuadonates/revenue-management-pricing-analytics)
+#### 💰 [Revenue Management & Pricing Analytics](https://gitlab.com/fuadonates/revenue-management-pricing-analytics)
 Internship experience in revenue management and pricing analytics with focus on price elasticity modeling and A/B testing.
 
 **Highlights**:
@@ -144,49 +144,49 @@ Internship experience in revenue management and pricing analytics with focus on 
 
 ### 🎓 Technical Skills Repositories
 
-#### 📦 [Data Engineering](https://github.com/fuadonates/data-engineering)
+#### 📦 [Data Engineering](https://gitlab.com/fuadonates/data-engineering)
 Comprehensive collection of data engineering projects, POCs, and POKs using Python, Spark, SQL, and cloud platforms. Demonstrates end-to-end pipeline development and best practices.
 
 **Tech Stack**: Python, Apache Spark, SQL, Cloud Platforms
 **Updated**: October 2025
 
-#### 🏗️ [Data Architecture](https://github.com/fuadonates/data-architecture)
+#### 🏗️ [Data Architecture](https://gitlab.com/fuadonates/data-architecture)
 Expertise in designing and optimizing data architectures for diverse business needs. Scalable solutions and architectural patterns.
 
 **Tech Stack**: System Design, Data Modeling, Architecture Patterns
 **License**: MIT
 
-#### ☁️ [Cloud Data Architecture](https://github.com/fuadonates/cloud-data-architecture)
+#### ☁️ [Cloud Data Architecture](https://gitlab.com/fuadonates/cloud-data-architecture)
 Cloud-based data solutions and architectures demonstrating modern cloud-native approaches to data platform design.
 
 **Tech Stack**: AWS, Azure, GCP, Infrastructure as Code
 **License**: MIT
 
-### 📈 [Data Analysis](https://github.com/fuadonates/data-analysis)
+### 📈 [Data Analysis](https://gitlab.com/fuadonates/data-analysis)
 Demonstrates skills in data manipulation, statistical analysis, visualization, and deriving actionable insights from complex datasets.
 
 **Tech Stack**: Python, Pandas, Visualization Tools
 **License**: MIT
 
-### 🔬 [Data Science](https://github.com/fuadonates/data-science)
+### 🔬 [Data Science](https://gitlab.com/fuadonates/data-science)
 Expertise in leveraging data to derive insights, build predictive models, and solve complex business problems using machine learning.
 
 **Tech Stack**: Python, Scikit-learn, Machine Learning
 **License**: MIT
 
-### 🔐 [Data Governance](https://github.com/fuadonates/data-governance)
+### 🔐 [Data Governance](https://gitlab.com/fuadonates/data-governance)
 Data governance frameworks, quality assurance, and regulatory compliance projects. Focus on data quality, lineage, and stewardship.
 
 **Tech Stack**: Data Quality Tools, Governance Frameworks
 **License**: MIT
 
-### 🔄 [Data Integration](https://github.com/fuadonates/data-integration)
+### 🔄 [Data Integration](https://gitlab.com/fuadonates/data-integration)
 Data integration solutions across various platforms and technologies. ETL/ELT processes and real-time data synchronization.
 
 **Tech Stack**: Integration Tools, ETL/ELT Frameworks
 **License**: MIT
 
-### 🗄️ [Database Administration](https://github.com/fuadonates/database-admin) ⭐ 2
+### 🗄️ [Database Administration](https://gitlab.com/fuadonates/database-admin) ⭐ 2
 Database design, optimization, security, and management across various database systems. Performance tuning and best practices.
 
 **Tech Stack**: PostgreSQL, MySQL, Database Management
@@ -194,7 +194,7 @@ Database design, optimization, security, and management across various database 
 
 ### 🎯 Personal Interests & Learning
 
-#### 🌱 [Metabolic Rift Calculator](https://github.com/fuadonates/metabolic-rift-calculator)
+#### 🌱 [Metabolic Rift Calculator](https://gitlab.com/fuadonates/metabolic-rift-calculator)
 Ecological economics tool exploring the concept of metabolic rift through data analysis. Calculating nutrient flows, ecological degradation, and resource depletion in agricultural systems.
 
 **Focus**: Nutrient Flow Analysis (NPK), Soil Health, Ecological Footprint, Environmental Justice
@@ -202,21 +202,21 @@ Ecological economics tool exploring the concept of metabolic rift through data a
 **Status**: Personal Project
 **License**: MIT
 
-#### 🏭 [IoT & Industry 5.0](https://github.com/fuadonates/iot-industry-automation)
+#### 🏭 [IoT & Industry 5.0](https://gitlab.com/fuadonates/iot-industry-automation)
 Exploring Internet of Things and Industry 5.0 concepts including automation, sensors, and smart manufacturing.
 
 **Learning Focus**: IoT Platforms, 5G, Edge Computing, Industrial Automation, Smart Sensors
 **Status**: Learning & Experimenting
 **License**: MIT
 
-#### 🕹️ [Game Development](https://github.com/fuadonates/game-development)
+#### 🕹️ [Game Development](https://gitlab.com/fuadonates/game-development)
 Exploring game development concepts, mechanics, and engines. Learning journey in creating interactive experiences and game logic.
 
 **Learning Focus**: Unity, C#, Game Design Patterns, Physics, AI
 **Status**: Learning & Experimenting
 **License**: MIT
 
-#### ☕ [Coffee Extraction Analytics](https://github.com/fuadonates/coffee-extraction-analytics)
+#### ☕ [Coffee Extraction Analytics](https://gitlab.com/fuadonates/coffee-extraction-analytics)
 Applying data analytics to espresso extraction optimization. Understanding TDS, extraction yield, pressure profiling, and brew parameters for perfect shots.
 
 **Focus**: Extraction Metrics, Pressure Profiling, Water Chemistry, Systematic Dialing-In
@@ -256,7 +256,7 @@ skills = {
 ## 📫 Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fuad-os/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fuadonates)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://gitlab.com/fuadonates)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
 ---
