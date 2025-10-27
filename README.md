@@ -73,7 +73,7 @@
 ### 🏢 Professional Experience Showcase
 
 #### ❄️ [Enterprise Data Warehouse](https://github.com/fuadonates/enterprise-data-warehouse)
-Snowflake-based security analytics data warehouse for IT department of a construction and infrastructure solutions company, processing 10M+ records daily with 98% automation rate and $146K annual savings.
+Snowflake-based security analytics data warehouse for IT department of a construction and infrastructure solutions company, processing 10M+ records daily with 98% automation rate and significant operational cost savings.
 
 **Highlights**:
 - 3-layer architecture (Bronze/Silver/Gold) with dimensional modeling
