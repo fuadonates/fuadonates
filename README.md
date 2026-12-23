@@ -1,6 +1,6 @@
 # Hi, I'm Fuad Onate
 
-**Senior Data Engineer & Snowflake / Cloud Data Architect** | 8+ Years | Medallion Lakehouses, dbt, Trino, Airflow, Spark & Python
+**Senior Data Engineer & Snowflake / Cloud Data Eng** | 8+ Years | Medallion Lakehouses, dbt, Trino, Airflow, Spark & Python
 
 Based in Chile (UTC-3). I design and deliver scalable, cost-aware data platforms, cloud migrations, and open-source analytics stacks with strong governance and operational reliability.
 
