@@ -6,6 +6,21 @@ Based in Chile (UTC-3). I design and deliver scalable, cost-aware data platforms
 
 ---
 
+## Selected Impact
+
+- **Multi-Cloud Medallion Platforms:** Architected Bronze/Silver/Gold lakehouses and ETL/ELT orchestration across GCP (BigQuery, Cloud Composer, Dataflow), Snowflake, Databricks, and Microsoft Fabric / OneLake.
+- **Large-Scale Analytics & Migration:** Delivered storage-migration analytics tracking 130M+ users and SQL Server-to-Databricks modernization patterns (T-SQL to Spark SQL / PySpark & Delta Lake).
+- **Federated Query & Data Governance:** Built reproducible open-source stacks combining Trino federated SQL, dbt, Apache Iceberg, OpenMetadata lineage, and declarative data contracts.
+
+---
+
+## Architecture Highlights
+
+- [Trino Federation Lab Architecture Diagram](https://github.com/fuadonates/trino-federation-lab/blob/main/docs/arquitectura.png) (PostgreSQL, MySQL, Iceberg/SeaweedFS, dbt, Superset)
+- [OpenMetadata Governance & Data Contracts Stack](https://github.com/fuadonates/data-governance-lab#readme) (lineage, data contracts, quality checks)
+
+---
+
 ## Flagship Projects
 
 | Repository | Focus | Core Stack |
