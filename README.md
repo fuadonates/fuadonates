@@ -18,6 +18,7 @@ Based in Chile (UTC-3). I design and deliver scalable, cost-aware data platforms
 
 - [Trino Federation Lab Architecture Diagram](https://github.com/fuadonates/trino-federation-lab/blob/main/docs/arquitectura.png) (PostgreSQL, MySQL, Iceberg/SeaweedFS, dbt, Superset)
 - [OpenMetadata Governance & Data Contracts Stack](https://github.com/fuadonates/data-governance-lab#readme) (lineage, data contracts, quality checks)
+- [NUX MG-50Li 3D Digital Twin Visualizer](https://github.com/fuadonates/nux-mg50li-mcp-server/blob/main/docs/screenshots/visor-3d-overview.png) (Three.js / WebGL 2 offline interface for USB-MIDI hardware control)
 
 ---
 
@@ -25,6 +26,7 @@ Based in Chile (UTC-3). I design and deliver scalable, cost-aware data platforms
 
 | Repository | Focus | Core Stack |
 |---|---|---|
+| [nux-mg50li-mcp-server](https://github.com/fuadonates/nux-mg50li-mcp-server) | USB-MIDI MCP server & Three.js 3D digital twin for NUX MG-50Li | Python, MCP, USB-MIDI/SysEx, Three.js, WebGL 2, Playwright, pytest |
 | [trino-federation-lab](https://github.com/fuadonates/trino-federation-lab) | Federated SQL lab across relational and lakehouse sources | Trino, PostgreSQL, MySQL, Apache Iceberg, SeaweedFS, dbt, Superset, Docker |
 | [data-governance-lab](https://github.com/fuadonates/data-governance-lab) | Local governance lab with declarative data contracts and lineage | OpenMetadata, Data Contracts, Data Quality, Docker Compose |
 | [data-eng-open-source](https://github.com/fuadonates/data-eng-open-source) | Docker-free OSS renewable-energy data platform | Python, Ingestion, Orchestration, Transformations, Dashboard |
